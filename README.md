@@ -62,7 +62,7 @@ It covers both established applications and emerging research directions, emphas
   - [6.9 Probabilistic Machine Learning](#69-probabilistic-machine-learning)
   - [6.10 Causal Inference](#610-causal-inference)
   - [6.11 Reinforcement Learning and Decision Processes](#611-reinforcement-learning-and-decision-processes)
-  - [6.12 Natural Language Processing and QNLP](#612-natural-language-processing-and-qnlp)
+  - [6.12 Natural Language Processing](#612-natural-language-processing)
 - [Type Theory for Artificial Intelligence](#type-theory-for-artificial-intelligence)
   - [7.1 Automated Theorem Proving](#71-automated-theorem-proving)
   - [7.2 AI-Assisted Formalization](#72-ai-assisted-formalization)
@@ -859,7 +859,7 @@ Resources:
 - [Towards Foundations of Categorical Cybernetics](https://arxiv.org/abs/2105.06332)
 - [AlgebraicDynamics.jl](https://github.com/AlgebraicJulia/AlgebraicDynamics.jl)
 
-## 6.12 Natural Language Processing and QNLP
+## 6.12 Natural Language Processing
 
 **Maturity:** Developing.
 
@@ -869,7 +869,6 @@ Topics:
 - Pregroup grammars.
 - Compact closed categories.
 - String diagrams for language.
-- Quantum natural language processing.
 - Categorical semantics of linguistic composition.
 - Tensor-based semantic representations.
 - Type-theoretic linguistic semantics.
